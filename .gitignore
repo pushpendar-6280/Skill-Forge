@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.corrupt
+data/skills.json
+data/settings.json
+exports/*
+!exports/.gitkeep
+.venv/
+.idea/
+.vscode/
